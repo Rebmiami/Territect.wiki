@@ -1,5 +1,7 @@
 # WARNING
-This guide is not complete and not all aspects of it may reflect the current state of this script. Please follow with caution, and if something seems off, please let me know.
+This guide is not complete. If something seems off, please let me know.
+
+If you are participating in the beta and see something here that you cannot replicate in your copy of the script, you may be using a slightly outdated version. Please download the newest version of the script or ask me to send it to you.
 
 # Welcome to the Territect wiki!
 This wiki will describe the features of Territect, how to use it, and some of its intricacies.
